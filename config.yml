@@ -1,0 +1,9 @@
+# Offline-safe Holm configuration for the TerraMaster package.
+# Keep the catalog empty until the user adds local service URLs.
+customization:
+  enabled: true
+wallpapers:
+  enabled: false
+weather:
+  enabled: false
+apps: []

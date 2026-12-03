@@ -1,0 +1,12 @@
+services:
+  app:
+    image: ghcr.io/man15h/holm:0.5.0
+    ports:
+      - "3000"
+    environment:
+      CONFIG_PATH: /app/config.yml
+      HOLM_SECRET_KEY: ${HOLM_SECRET_KEY:?set HOLM_SECRET_KEY}
+    volumes:
+      - ./config.yml:/app/config.yml:ro
+      - ./app-data:/app/data
+    restart: unless-stopped
