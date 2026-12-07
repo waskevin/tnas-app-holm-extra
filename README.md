@@ -11,3 +11,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - ARM64 screenshot: `precheck-screenshots/extra100/holm/arm64/runtime-fixed4.png`
 - The tested ARM fixture pre-created the bind-mounted data directory with uid 1000 ownership. This remains an install-time packaging prerequisite and is not yet an official-submission approval.
 - Submission status: offline_only_not_submitted
+- App IDs: `holm-extra-tnas`, `holm-extra-tnas-arm64`
+- Package version: `1.0.1`
